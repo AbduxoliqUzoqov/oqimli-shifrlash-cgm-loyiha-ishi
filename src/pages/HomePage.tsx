@@ -3,9 +3,13 @@ import {
   BookOpenText,
   Cpu,
   Eye,
+  GithubLogo,
+  GraduationCap,
   LockKey,
+  MapPin,
   ShieldWarning,
   SlidersHorizontal,
+  UsersThree,
 } from '@phosphor-icons/react';
 import { motion } from 'motion/react';
 import { useMemo, useState } from 'react';
@@ -304,6 +308,53 @@ export function HomePage({
               </div>
             </button>
           ))}
+        </div>
+      </section>
+
+      {/* Loyiha ishi mualliflari va GitHub havolasi */}
+      <section className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
+        <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
+          <div className="space-y-4">
+            <div className="flex flex-wrap items-center gap-3">
+              <div className="inline-flex items-center gap-2 text-lg font-bold text-slate-900 sm:text-xl">
+                <GraduationCap size={24} weight="duotone" className="shrink-0 text-sky-600" />
+                <span>Kriptografiya usullari fanidan loyiha ishi</span>
+              </div>
+              <span className="inline-flex items-center rounded-xl border border-emerald-200 bg-emerald-50 px-3.5 py-1.5 font-mono text-sm font-bold text-emerald-800 sm:text-base">
+                714-24 Ax guruh
+              </span>
+              <span className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-1.5 text-sm font-bold text-slate-800 sm:text-base">
+                <MapPin size={18} weight="duotone" className="shrink-0 text-sky-600" />
+                <span>Toshkent · 2026</span>
+              </span>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2.5">
+              <div className="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-600 sm:text-base">
+                <UsersThree size={20} weight="duotone" className="text-sky-600" />
+                <span>Mualliflar:</span>
+              </div>
+              {['Abduxoliq Uzoqov', 'Meyliyev Shohruh', 'Bosimov Ozodbek'].map((member) => (
+                <span
+                  key={member}
+                  className="rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-1.5 text-sm font-bold text-slate-900 sm:text-base"
+                >
+                  {member}
+                </span>
+              ))}
+            </div>
+          </div>
+
+          <a
+            href="https://github.com/AbduxoliqUzoqov/oqimli-shifrlash-cgm-loyiha-ishi"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex w-full shrink-0 items-center justify-center gap-2 rounded-xl border border-slate-300 bg-slate-900 px-6 py-3.5 text-base font-bold text-white shadow-sm transition hover:bg-slate-800 active:scale-[0.98] lg:w-auto"
+          >
+            <GithubLogo size={21} weight="fill" />
+            <span>GitHub</span>
+            <ArrowRight size={17} weight="bold" />
+          </a>
         </div>
       </section>
     </div>
