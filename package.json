@@ -1,7 +1,26 @@
 {
-  "name": "gcd_maruza",
-  "private": true,
-  "version": "0.0.0",
+  "name": "streamcipher-lab",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "StreamCipher Lab — Oqimli shifrlarni (Vernam OTP, LFSR, RC4, A5/1 GSM, ChaCha20) qadamma-qadam vizual o‘rganish platformasi",
+  "homepage": "https://oqimli-shifrlash.vercel.app/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AbduxoliqUzoqov/oqimli-shifrlash-cgm-loyiha-ishi.git"
+  },
+  "keywords": [
+    "cryptography",
+    "stream-cipher",
+    "vernam",
+    "otp",
+    "lfsr",
+    "rc4",
+    "a51",
+    "chacha20",
+    "visualizer",
+    "education"
+  ],
+  "author": "Abduxoliq Uzoqov, Meyliyev Shohruh, Bosimov Ozodbek",
   "type": "module",
   "scripts": {
     "dev": "vite",
